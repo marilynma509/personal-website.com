@@ -338,6 +338,40 @@
 
   .reveal{ opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease; }
   .reveal.in{ opacity:1; transform:none; }
+
+     .hero-layout {
+  display: grid;
+  gap: 32px;
+  align-items: start;
+}
+@media (min-width: 900px) {
+  .hero-layout {
+    grid-template-columns: 1fr 340px;
+    gap: 48px;
+  }
+}
+.hero-photo {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 16px 32px rgba(20, 24, 28, 0.1);
+  background: #f0f0f0;
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (min-width: 900px) {
+  .hero-photo {
+    aspect-ratio: 4 / 5;
+    position: sticky;
+    top: 100px;
+  }
+}
+
+
+
 </style>
 </head>
 <body>
@@ -358,65 +392,54 @@
 
 <main id="main">
 
-  <!-- ---------- HERO ---------- -->
-  <section class="hero">
-    <div class="wrap">
-      <span class="badge"><span class="dot"></span> Bridging IT Infrastructure &amp; Business Analytics</span>
+ <!-- ---------- HERO ---------- -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-layout">
+      <div>
+        <span class="badge"><span class="dot"></span> Bridging IT Infrastructure &amp; Business Analytics</span>
 
-      <h1>Connecting Technology<br>and Business, with <em>Precision.</em></h1>
+        <h1>Connecting Technology<br>and Business, with <em>Precision.</em></h1>
 
-      <p class="lede" style="color:var(--ink); font-weight:600;">
-        Analytical. Detail-driven. Systems thinker. Bridges technology and business needs.
-      </p>
-      <p class="lede">
-        Currently based in Christchurch, New Zealand, pursuing a Master of Business Informatics
-        (Business Analytics) alongside hands-on IT infrastructure project experience gained in
-        Singapore and Beijing. I enjoy translating technical and operational complexity into
-        clear, structured solutions — combining SQL, Power BI, and process analysis with
-        real-world delivery experience.
-      </p>
-      <p class="lede">
-        Experience coordinating IT infrastructure projects for a Singapore-based company across
-        Singapore and Beijing, and delivering global brand service standards across Hilton, Hyatt
-        and IHG (Crowne Plaza). These roles built strong stakeholder management, cross-functional
-        coordination, and the ability to keep complex projects on track under tight deadlines.
-      </p>
-      <p class="lede">
-        Fluent in Mandarin and English, I communicate effectively across cross-cultural teams
-        and enjoy learning new technologies — from digital software to AI-driven tools — to
-        continuously refine processes and improve outcomes.
-      </p>
+        <p class="lede" style="color:var(--ink); font-weight:600;">
+          Analytical. Detail-driven. Systems thinker. Bridges technology and business needs.
+        </p>
+        <p class="lede">
+          Currently based in Christchurch, New Zealand, pursuing a Master of Business Informatics
+          (Business Analytics) alongside hands-on IT infrastructure project experience gained in
+          Singapore and Beijing. I enjoy translating technical and operational complexity into
+          clear, structured solutions — combining SQL, Power BI, and process analysis with
+          real-world delivery experience.
+        </p>
+        <p class="lede">
+          Experience coordinating IT infrastructure projects for a Singapore-based company across
+          Singapore and Beijing, and delivering global brand service standards across Hilton, Hyatt
+          and IHG (Crowne Plaza). These roles built strong stakeholder management, cross-functional
+          coordination, and the ability to keep complex projects on track under tight deadlines.
+        </p>
+        <p class="lede">
+          Fluent in Mandarin and English, I communicate effectively across cross-cultural teams
+          and enjoy learning new technologies — from digital software to AI-driven tools — to
+          continuously refine processes and improve outcomes.
+        </p>
 
-      <div class="hero-ctas">
-        <a class="btn btn-primary" href="Ni_Ma_Resume.pdf" download>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-          Download CV
-        </a>
-        <a class="btn btn-ghost" href="#experience">
-          View Experience
-        </a>
-      </div>
-
-      <div class="hero-visual reveal">
-        <div class="float-card">
-          <span class="ic">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#14181C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6h4a2 2 0 0 1 2 2v4"/><path d="M14 18H10a2 2 0 0 1-2-2v-4"/></svg>
-          </span>
-          <span><strong>Bridging Tech &amp; Business</strong>IT Infrastructure + Analytics</span>
-        </div>
-        <div class="glyphs">
-          <span class="en"><span>BILINGUAL &middot; CROSS-CULTURAL</span>Chinese &amp; English</span>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="Ni_Ma_Resume.pdf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download CV
+          </a>
+          <a class="btn btn-ghost" href="#experience">
+            View Experience
+          </a>
         </div>
       </div>
 
-      <div class="stats reveal">
-        <div class="stat"><div class="num">SG</div><div class="label">IT Infrastructure Experience</div></div>
-        <div class="stat"><div class="num">3</div><div class="label">Global Hotel Brands</div></div>
-        <div class="stat"><div class="num">SQL</div><div class="label">+ Power BI Skills</div></div>
-        <div class="stat"><div class="num">2027</div><div class="label">Master's Expected</div></div>
+      <div class="hero-photo">
+        <img src="profile.jpg" alt="Ni Ma">
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- ---------- CAREER HIGHLIGHTS ---------- -->
   <section id="experience">
